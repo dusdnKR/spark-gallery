@@ -12,3 +12,5 @@ Independent vector silhouette refined with a flowing scarf/coat, slender profile
 
 ## Umbrella only
 Removed the human silhouette entirely; kept canopy, shaft and curved handle. Rain stroke widths are now 1.4–2.8 CSS pixels (previously 4.9–8.4).
+
+2026-12-14: Restored first-refinement rain width (4.9–8.4 CSS px), retaining standalone umbrella.
