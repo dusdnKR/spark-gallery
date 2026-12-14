@@ -1,49 +1,109 @@
+<div align="center">
+
 # Spark Gallery
 
-15 interactive art experiments to spark your imagination through play.
+**15 interactive art experiments to spark your imagination through play**
 
-Built with React, TypeScript and Canvas/WebGL. Drag, brush, tilt, feed and paint to discover what a small gesture can create.
+[![Demo](https://img.shields.io/badge/Demo-Spark%20Gallery-0A66C2?style=flat-square)](https://play-form-dusdn.roomyclover9.chatgpt.site)&nbsp;
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)&nbsp;
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)&nbsp;
+[![License](https://img.shields.io/badge/Code%20license-MIT-green?style=flat-square)](LICENSE)
 
-[Explore Spark Gallery](https://play-form-dusdn.roomyclover9.chatgpt.site)
+</div>
 
-## GitHub repository
+---
 
-- **Name:** `spark-gallery`
-- **Description:** 15 interactive art experiments to spark your imagination through play.
-- **Topics:** `interactive-art`, `creative-coding`, `digital-art`, `web-experiments`, `react`, `typescript`, `canvas`, `threejs`, `vite`, `hackathon`
+## Overview
 
-## Run
+Digital art invites more than a passing glance. A small gesture can change a scene: a brush through hair, a ripple across a pond, or a trail drawn through snow.
 
-Use Node.js 22 or later.
+**Spark Gallery** is a browser-based collection of 15 playable art experiments built for the Codex Community Hackathon. React and TypeScript organize the gallery, while Canvas 2D and Three.js animate scenes that respond to pointer input. Each scene loads when opened; no account, backend, or API key is required.
 
-```sh
+## Features
+
+- A circular gallery with drag, scroll, and arrow-key navigation, plus a grid view.
+- Painting, particles, reflections, shadows, and playful physics across 15 scenes.
+- Direct links to individual scenes through hash routes, such as `/#/waterlilies`.
+- In-app artwork credits and separate licensing records for external assets.
+
+| Experiment | Interaction |
+|---|---|
+| A little breeze | Move through an almond blossom scene. |
+| Good hair day | Brush the character's hair and change its outfit color. |
+| After dark | Mix and launch fireworks. |
+| A winter pause | Leave marks in the snow. |
+| Leave a trace | Draw on a foggy mirror. |
+| Same, but different | Interact with a Three.js lava scene. |
+| Make some room | Move through a crowd. |
+| A chance of colour | Pour colored paint over an umbrella. |
+| Venus, Water & Oil | Tilt a vessel containing a painted Venus. |
+| Bremen Shadow Play | Arrange figures in a shadow scene. |
+| Impossible Stairs | Explore a Penrose staircase animation. |
+| Goldfish Bowl | Feed swimming goldfish. |
+| Four Hourglasses | Flip hourglasses and watch the sand fall. |
+| Crumpled Paper | Hold to crumple and throw a sheet of paper. |
+| Water Lilies | Move lilies across a painted pond. |
+
+## Repository layout
+
+```text
+spark-gallery/
+├── src/                    # Application source
+│   ├── App.tsx             # Gallery navigation and scene routes
+│   ├── scenes/             # Fifteen interactive art scenes
+│   ├── components/         # Icons and artwork loading states
+│   ├── lib/                # Shared canvas helpers
+│   ├── design/             # Design tokens
+│   └── gallery.css         # Gallery and scene styles
+├── public/                 # Static artwork and browser credits
+├── scripts/                # Scene and artwork regression checks
+├── .github/workflows/      # Build and regression checks
+├── ASSETS.md               # Asset provenance and license terms
+├── asset-manifest.json     # Artwork integrity hashes
+└── vite.config.ts          # Development and production build settings
+```
+
+## Getting started
+
+### Installation
+
+Use Node.js 22.12 or later. Run the following commands from the repository root:
+
+```bash
 npm ci
+```
+
+### Development
+
+```bash
 npm run dev
+```
+
+Open the local URL printed by Vite. Drag or scroll to browse, use the arrow keys to rotate the gallery, or select the grid button to see all scenes. Select an artwork to open it; the home button or Escape returns to the gallery.
+
+### Production build
+
+```bash
 npm run build
+npm run preview
 ```
 
-`dist/` is the static site output. The app currently assumes a domain-root deployment; GitHub repository Pages subpaths need asset/base-path changes before hosting there. Publishing the source repository does not itself host the site.
+The build writes the static site to `dist/`. Deploy its contents at a domain root. GitHub Pages project subpaths require changes to both Vite's base path and the root-relative asset and credits URLs. The demo linked above is hosted separately from this repository.
 
-## Controls
+### Checks
 
-Drag or scroll the gallery, or use the arrow keys. The grid button changes the view. Home or Escape returns to the gallery. Each scene responds to pointer input; artwork credits are linked from the footer.
-
-## Source history and credits
-
-This repository starts from a new, sanitized snapshot dated 2026-12-14. It contains no previous development history, original FFF umbrella image, old restoration, deployment archives, Notion briefs, certificates, screenshots, local account metadata or hosting credentials. The standalone umbrella is an independently constructed SVG.
-
-Concept inspiration: [Form Follows Function](https://fff.cmiscm.com/) by Jongmin Kim. This is an independent learning project, not an official or endorsed version. Original expression and third-party rights remain with their owners.
-
-The existing Troll illustration is intentionally retained, credited and separately licensed CC BY-SA 2.0. The photograph's licence is confirmed; clearance of any underlying doll/character design is not established. Noncommercial use and eye mosaics are not automatic rights clearance. This export is technically cleaned for sharing, not a legal guarantee that every possible claim is resolved. See ASSETS.md and RELEASE-NOTES.md before publishing.
-
-## Licence
-
-Project code and original Rainwalker SVG: MIT (LICENSE). Other assets have the separate terms in ASSETS.md; do not describe the entire repository as exclusively MIT. Dependencies retain their own licences.
-
-## Checks
-
-```sh
-node scripts/check-snow-marks.mjs
-node scripts/check-artwork-loading.mjs
-node scripts/check-rainwalker.mjs
+```bash
+npm test
 ```
+
+The checks cover snow-mark rendering, delayed artwork loading and unmount behavior, and the umbrella's collision silhouette. GitHub Actions runs these checks and the TypeScript/Vite build on pushes and pull requests.
+
+## Acknowledgment
+
+Concept inspiration: [Form Follows Function](https://fff.cmiscm.com/) by Jongmin Kim. Spark Gallery is an independent learning project and is not affiliated with or endorsed by the original creator.
+
+The Troll illustration adapts *Wall of Trolls* by Phil! Gold under CC BY-SA 2.0. Painting fragments, generated layers, and the externally loaded Pretendard font are documented in [asset provenance and license terms](ASSETS.md). No third-party source files are vendored.
+
+## License
+
+Project-authored code, the original umbrella SVG, and project-held rights in generated layers are available under [MIT](LICENSE). The Troll illustration uses CC BY-SA 2.0; painting reproductions, the external font, and dependencies have separate terms and rights notes in [ASSETS.md](ASSETS.md).
