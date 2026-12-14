@@ -2,7 +2,7 @@
 
 ## Original code and Rainwalker
 
-All project-authored source code and `public/assets/rainwalker-original.svg` are offered under MIT. Rainwalker was constructed from new SVG paths on 2026-12-14: hooded cropped raincoat, backpack, wide walking stride and broad six-panel canopy. No FFF sprite pixels, tracing or restoration are embedded. Originality of these paths is a process record, not a warranty against all third-party claims.
+All project-authored source code and `public/assets/rainwalker-original.svg` are offered under MIT. Rainwalker was constructed from new SVG paths on 2026-12-14: slender profile, wind-swept scarf and coat hem, lifted heel and finely scalloped canopy. No FFF sprite pixels, tracing or restoration are embedded. Originality of these paths is a process record, not a warranty against all third-party claims.
 
 ## Troll illustration — separate CC BY-SA 2.0 terms
 

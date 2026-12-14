@@ -1,22 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="220" height="370" viewBox="0 0 220 370">
-<title>Rainwalker — original geometric umbrella traveller</title>
-<desc>Independently drawn for Play Form, 2026-12-14. A hooded traveller with a small backpack and bent walking legs under a broad scalloped umbrella.</desc>
+<title>Rainwalker — a figure in a passing breeze</title>
+<desc>Original vector drawing for Play Form. A slender traveller in profile, an unfurling scarf and softly swept raincoat, one heel lifted beneath a finely scalloped canopy. Independently constructed curves, not traced from a reference sprite.</desc>
 <g fill="#292c2e">
-<!-- Broad six-panel canopy, built from independent geometric curves. -->
-<path d="M0 92Q27 34 91 23Q109 19 127 23Q193 35 221 92Q201 82 183 96Q166 81 147 96Q128 81 110 96Q92 81 73 96Q55 81 37 96Q19 82 0 92Z"/>
-<path d="M108 14Q110 10 112 14L113 25H107Z"/>
-<!-- Backpack separate from the cropped rain jacket. -->
-<path d="M159 168Q178 167 183 188L186 224Q185 236 176 238L164 235L157 184Z"/>
-<!-- Hood and small profile, no hat, long coat or original pose. -->
-<path d="M122 155Q116 133 128 122Q140 110 154 124Q162 134 157 149L164 153Q164 158 156 159L150 166L133 163Z"/>
-<path d="M131 166Q142 160 154 167L168 186L177 251Q157 263 124 254L123 219L111 202L115 183Z"/>
-<!-- Lifted forearm holds the centre shaft. -->
-<path d="M128 182Q133 177 138 183L137 197Q130 208 120 209L103 198L101 176Q101 169 107 169Q113 169 113 177L114 190L125 193Z"/>
-<!-- Bent, wide-stride legs and chunky rain boots. -->
-<path d="M128 252L149 255L143 287L121 317L117 346L98 345L101 309L122 281Z"/>
-<path d="M150 255L170 251L174 291L161 322L174 342L159 352L141 325Q138 318 142 310L153 284Z"/>
-<path d="M98 338L118 340L119 354Q107 363 86 357L85 349L98 345Z"/>
-<path d="M157 342L175 333L184 346Q189 350 186 355L169 361L159 353Z"/>
+<!-- The broad canopy is supported by quiet, shallow scallops. -->
+<path d="M-1 92C19 54 57 27 96 23C108 21 117 21 130 24C171 30 204 58 221 92Q203 82 183 94Q165 81 147 94Q129 81 110 94Q92 81 73 94Q54 81 37 94Q19 82 -1 92Z"/>
+<path d="M109 14Q110 11 111 14L112 24H108Z"/>
+<!-- Hair, brow, nose and chin use a single flowing profile. -->
+<path d="M140 120C144 113 141 106 134 104C127 100 116 104 114 113L113 123L107 132Q108 135 114 135L115 142Q118 147 125 145L128 157L140 154L135 141C144 136 145 129 140 120Z"/>
+<path d="M113 115Q109 108 116 104Q125 94 137 103Q143 100 146 108Q149 119 141 127L134 122L132 112Q123 117 113 115Z"/>
+<!-- A wind-drawn scarf has an asymmetric ribbon and tapered tail. -->
+<path d="M124 151Q134 145 143 152Q159 161 174 151Q187 143 201 149Q183 150 182 161Q166 174 142 160L129 164Z"/>
+<path d="M143 158Q157 163 171 174Q188 188 201 182Q187 196 168 182L143 166Z"/>
+<!-- Coat opens into a curved hem; transparent slits retain a light ink-drawn feel. -->
+<path fill-rule="evenodd" d="M127 156C139 151 151 159 153 177C157 204 163 230 182 264C168 272 156 272 145 267C127 283 105 284 83 278C108 257 115 235 119 211L115 181Q114 164 127 156Z M143 204Q144 228 152 251Q144 241 139 226Z M124 242Q117 263 101 273Q115 270 129 258Z"/>
+<!-- Elbow and wrist carry the umbrella naturally, with open space beneath the arm. -->
+<path d="M140 170Q143 166 148 170Q151 174 147 181L129 197Q124 201 119 197L106 181L105 168Q104 163 108 162Q113 161 114 168L113 177L125 184L138 173Z"/>
+<!-- A long planted leg and a trailing lifted heel give an unhurried stride. -->
+<path d="M130 269L143 267Q139 292 123 314L106 344L97 341L110 308Q118 287 121 273Z"/>
+<path d="M148 269L161 271L159 304Q158 312 152 318L145 326L159 343L152 349L132 330Q128 325 134 317L145 300Z"/>
+<path d="M97 337L107 341L105 351Q93 356 79 352Q76 349 81 346L94 343Z"/>
+<path d="M152 340L161 340L171 350Q176 355 172 357Q164 359 157 352L150 347Z"/>
 </g>
-<path d="M110 92V190Q110 203 120 201" fill="none" stroke="#292c2e" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M110 92V181Q110 195 120 194Q124 192 123 188" fill="none" stroke="#292c2e" stroke-width="2.8" stroke-linecap="round"/>
 </svg>
+
