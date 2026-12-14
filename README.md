@@ -39,26 +39,26 @@ Digital art invites more than a passing glance. A small gesture can change a sce
 - Direct links to individual scenes through hash routes, such as `/#/waterlilies`.
 - In-app artwork credits and separate licensing records for external assets.
 
-<table align="center">
+<table width="100%">
 <thead>
-<tr><th>Experiment</th><th>Interaction</th></tr>
+<tr><th>Experiment</th><th width="10000">Interaction</th></tr>
 </thead>
 <tbody>
-<tr><td>A little breeze</td><td>Move through an almond blossom scene.</td></tr>
-<tr><td>Good hair day</td><td>Brush the character&#x27;s hair and change its outfit color.</td></tr>
-<tr><td>After dark</td><td>Mix and launch fireworks.</td></tr>
-<tr><td>A winter pause</td><td>Leave marks in the snow.</td></tr>
-<tr><td>Leave a trace</td><td>Draw on a foggy mirror.</td></tr>
-<tr><td>Same, but different</td><td>Interact with a Three.js lava scene.</td></tr>
-<tr><td>Make some room</td><td>Move through a crowd.</td></tr>
-<tr><td>A chance of colour</td><td>Pour colored paint over an umbrella.</td></tr>
-<tr><td>Venus, Water &amp; Oil</td><td>Tilt a vessel containing a painted Venus.</td></tr>
-<tr><td>Bremen Shadow Play</td><td>Arrange figures in a shadow scene.</td></tr>
-<tr><td>Impossible Stairs</td><td>Explore a Penrose staircase animation.</td></tr>
-<tr><td>Goldfish Bowl</td><td>Feed swimming goldfish.</td></tr>
-<tr><td>Four Hourglasses</td><td>Flip hourglasses and watch the sand fall.</td></tr>
-<tr><td>Crumpled Paper</td><td>Hold to crumple and throw a sheet of paper.</td></tr>
-<tr><td>Water Lilies</td><td>Move lilies across a painted pond.</td></tr>
+<tr><td>A&nbsp;little&nbsp;breeze</td><td>Move through an almond blossom scene.</td></tr>
+<tr><td>Good&nbsp;hair&nbsp;day</td><td>Brush the character&#x27;s hair and change its outfit color.</td></tr>
+<tr><td>After&nbsp;dark</td><td>Mix and launch fireworks.</td></tr>
+<tr><td>A&nbsp;winter&nbsp;pause</td><td>Leave marks in the snow.</td></tr>
+<tr><td>Leave&nbsp;a&nbsp;trace</td><td>Draw on a foggy mirror.</td></tr>
+<tr><td>Same,&nbsp;but&nbsp;different</td><td>Interact with a Three.js lava scene.</td></tr>
+<tr><td>Make&nbsp;some&nbsp;room</td><td>Move through a crowd.</td></tr>
+<tr><td>A&nbsp;chance&nbsp;of&nbsp;colour</td><td>Pour colored paint over an umbrella.</td></tr>
+<tr><td>Venus,&nbsp;Water&nbsp;&amp;&nbsp;Oil</td><td>Tilt a vessel containing a painted Venus.</td></tr>
+<tr><td>Bremen&nbsp;Shadow&nbsp;Play</td><td>Arrange figures in a shadow scene.</td></tr>
+<tr><td>Impossible&nbsp;Stairs</td><td>Explore a Penrose staircase animation.</td></tr>
+<tr><td>Goldfish&nbsp;Bowl</td><td>Feed swimming goldfish.</td></tr>
+<tr><td>Four&nbsp;Hourglasses</td><td>Flip hourglasses and watch the sand fall.</td></tr>
+<tr><td>Crumpled&nbsp;Paper</td><td>Hold to crumple and throw a sheet of paper.</td></tr>
+<tr><td>Water&nbsp;Lilies</td><td>Move lilies across a painted pond.</td></tr>
 </tbody>
 </table>
 
