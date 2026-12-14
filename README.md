@@ -4,12 +4,19 @@
 
 **15 interactive art experiments to spark your imagination through play**
 
+*Created for the Codex Community Hackathon*
+
+**[Open Spark Gallery — live interactive demo](https://play-form-dusdn.roomyclover9.chatgpt.site)**
+
 [![Demo](https://img.shields.io/badge/Demo-Spark%20Gallery-0A66C2?style=flat-square)](https://play-form-dusdn.roomyclover9.chatgpt.site)&nbsp;
+![Hackathon](https://img.shields.io/badge/Codex-Community%20Hackathon-412991?style=flat-square)&nbsp;
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)&nbsp;
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)&nbsp;
 [![License](https://img.shields.io/badge/Code%20license-MIT-green?style=flat-square)](LICENSE)
 
 </div>
+
+https://github.com/user-attachments/assets/2ebde974-2f27-4e45-9b22-2e3aa44ef154
 
 ---
 
