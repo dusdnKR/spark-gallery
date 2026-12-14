@@ -9,3 +9,6 @@
 
 ## Rainwalker refinement
 Independent vector silhouette refined with a flowing scarf/coat, slender profile and a lifted heel. Display scale increased by 16%. Paint/rain stroke widths reduced from 12.6–21px to 4.9–8.4px; highlights scaled down too. No historical reference assets were reintroduced.
+
+## Umbrella only
+Removed the human silhouette entirely; kept canopy, shaft and curved handle. Rain stroke widths are now 1.4–2.8 CSS pixels (previously 4.9–8.4).

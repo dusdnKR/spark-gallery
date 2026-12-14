@@ -1,26 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="220" height="370" viewBox="0 0 220 370">
-<title>Rainwalker — a figure in a passing breeze</title>
-<desc>Original vector drawing for Play Form. A slender traveller in profile, an unfurling scarf and softly swept raincoat, one heel lifted beneath a finely scalloped canopy. Independently constructed curves, not traced from a reference sprite.</desc>
+<title>Umbrella — original standalone silhouette</title>
+<desc>Independent vector drawing for Play Form. A finely scalloped canopy, slender shaft and curved handle; no person. Not traced from a reference sprite.</desc>
 <g fill="#292c2e">
 <!-- The broad canopy is supported by quiet, shallow scallops. -->
 <path d="M-1 92C19 54 57 27 96 23C108 21 117 21 130 24C171 30 204 58 221 92Q203 82 183 94Q165 81 147 94Q129 81 110 94Q92 81 73 94Q54 81 37 94Q19 82 -1 92Z"/>
 <path d="M109 14Q110 11 111 14L112 24H108Z"/>
-<!-- Hair, brow, nose and chin use a single flowing profile. -->
-<path d="M140 120C144 113 141 106 134 104C127 100 116 104 114 113L113 123L107 132Q108 135 114 135L115 142Q118 147 125 145L128 157L140 154L135 141C144 136 145 129 140 120Z"/>
-<path d="M113 115Q109 108 116 104Q125 94 137 103Q143 100 146 108Q149 119 141 127L134 122L132 112Q123 117 113 115Z"/>
-<!-- A wind-drawn scarf has an asymmetric ribbon and tapered tail. -->
-<path d="M124 151Q134 145 143 152Q159 161 174 151Q187 143 201 149Q183 150 182 161Q166 174 142 160L129 164Z"/>
-<path d="M143 158Q157 163 171 174Q188 188 201 182Q187 196 168 182L143 166Z"/>
-<!-- Coat opens into a curved hem; transparent slits retain a light ink-drawn feel. -->
-<path fill-rule="evenodd" d="M127 156C139 151 151 159 153 177C157 204 163 230 182 264C168 272 156 272 145 267C127 283 105 284 83 278C108 257 115 235 119 211L115 181Q114 164 127 156Z M143 204Q144 228 152 251Q144 241 139 226Z M124 242Q117 263 101 273Q115 270 129 258Z"/>
-<!-- Elbow and wrist carry the umbrella naturally, with open space beneath the arm. -->
-<path d="M140 170Q143 166 148 170Q151 174 147 181L129 197Q124 201 119 197L106 181L105 168Q104 163 108 162Q113 161 114 168L113 177L125 184L138 173Z"/>
-<!-- A long planted leg and a trailing lifted heel give an unhurried stride. -->
-<path d="M130 269L143 267Q139 292 123 314L106 344L97 341L110 308Q118 287 121 273Z"/>
-<path d="M148 269L161 271L159 304Q158 312 152 318L145 326L159 343L152 349L132 330Q128 325 134 317L145 300Z"/>
-<path d="M97 337L107 341L105 351Q93 356 79 352Q76 349 81 346L94 343Z"/>
-<path d="M152 340L161 340L171 350Q176 355 172 357Q164 359 157 352L150 347Z"/>
 </g>
-<path d="M110 92V181Q110 195 120 194Q124 192 123 188" fill="none" stroke="#292c2e" stroke-width="2.8" stroke-linecap="round"/>
+<path d="M110 92V190C110 209 131 209 131 193" fill="none" stroke="#292c2e" stroke-width="2.8" stroke-linecap="round"/>
 </svg>
-
