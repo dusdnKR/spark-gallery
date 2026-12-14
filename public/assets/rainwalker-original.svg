@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="370" viewBox="0 0 220 370">
+<title>Rainwalker — original geometric umbrella traveller</title>
+<desc>Independently drawn for Play Form, 2026-12-14. A hooded traveller with a small backpack and bent walking legs under a broad scalloped umbrella.</desc>
+<g fill="#292c2e">
+<!-- Broad six-panel canopy, built from independent geometric curves. -->
+<path d="M0 92Q27 34 91 23Q109 19 127 23Q193 35 221 92Q201 82 183 96Q166 81 147 96Q128 81 110 96Q92 81 73 96Q55 81 37 96Q19 82 0 92Z"/>
+<path d="M108 14Q110 10 112 14L113 25H107Z"/>
+<!-- Backpack separate from the cropped rain jacket. -->
+<path d="M159 168Q178 167 183 188L186 224Q185 236 176 238L164 235L157 184Z"/>
+<!-- Hood and small profile, no hat, long coat or original pose. -->
+<path d="M122 155Q116 133 128 122Q140 110 154 124Q162 134 157 149L164 153Q164 158 156 159L150 166L133 163Z"/>
+<path d="M131 166Q142 160 154 167L168 186L177 251Q157 263 124 254L123 219L111 202L115 183Z"/>
+<!-- Lifted forearm holds the centre shaft. -->
+<path d="M128 182Q133 177 138 183L137 197Q130 208 120 209L103 198L101 176Q101 169 107 169Q113 169 113 177L114 190L125 193Z"/>
+<!-- Bent, wide-stride legs and chunky rain boots. -->
+<path d="M128 252L149 255L143 287L121 317L117 346L98 345L101 309L122 281Z"/>
+<path d="M150 255L170 251L174 291L161 322L174 342L159 352L141 325Q138 318 142 310L153 284Z"/>
+<path d="M98 338L118 340L119 354Q107 363 86 357L85 349L98 345Z"/>
+<path d="M157 342L175 333L184 346Q189 350 186 355L169 361L159 353Z"/>
+</g>
+<path d="M110 92V190Q110 203 120 201" fill="none" stroke="#292c2e" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,54 @@
+[
+  {
+    "file": "public/assets/almond-original-1.png",
+    "sha256": "df310674fb49f9981aeac865e76fbb6fd74fa26a86d8b4e547423311bf2ba2f7"
+  },
+  {
+    "file": "public/assets/almond-original-2.png",
+    "sha256": "85eda2d96254d1aca671b05edf92e335664824d9924d9668fcf734175f311cd6"
+  },
+  {
+    "file": "public/assets/almond-original-3.png",
+    "sha256": "a72a072f15c378672f742f214f8d44895c6db3b9892b9845bcae1fddec0f6dd9"
+  },
+  {
+    "file": "public/assets/almond-sky-v2.webp",
+    "sha256": "1b261adb060b9beb6d20a828646fc64efc8f91c229b246954442b35f5b2985df"
+  },
+  {
+    "file": "public/assets/almond-tree-v2.webp",
+    "sha256": "027d501edd083eca26d0be3c89cca3f4431576104d6f435621cc3ba258abebdf"
+  },
+  {
+    "file": "public/assets/pond.webp",
+    "sha256": "3e6056156db99d4ecae2e1eae95497cf43e2557a14c2c88042a48af42296ecdf"
+  },
+  {
+    "file": "public/assets/lily-v4-1.webp",
+    "sha256": "182e73e39ae275c2d82abfe9f0fece667701047a0bf1a6ab4baa264cd8a3b02a"
+  },
+  {
+    "file": "public/assets/lily-v4-2.webp",
+    "sha256": "66cf3b956bd85dd71916da0f96f3e37d3c76648c64a309bd04ada64e0ab6d395"
+  },
+  {
+    "file": "public/assets/lily-v4-3.webp",
+    "sha256": "e9f021a0911aa87e43146268d216b10f141f9fe8191dda078a761bb56bd45c13"
+  },
+  {
+    "file": "public/assets/lily-v4-4.webp",
+    "sha256": "e57f7a4d804e901ce6abf4530aa607d615ae3f48e8e9b9264714976dacf75391"
+  },
+  {
+    "file": "public/assets/venus-original.png",
+    "sha256": "3101c8ebf93d225546de6f96432b66f8e7d35baae7ae624f5345dfeee2d9f487"
+  },
+  {
+    "file": "public/assets/troll-body-v2.webp",
+    "sha256": "6149ef58050643f52fa85f5ba1f1a3057999c5e86cc860c88fd874211cb7404a"
+  },
+  {
+    "file": "public/assets/rainwalker-original.svg",
+    "sha256": "bf26cd5ecac7e4796b5f53d80fe116ecf4bed3b6876a0a3c95ef52f4bbacd7f0"
+  }
+]
