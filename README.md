@@ -16,7 +16,13 @@
 
 </div>
 
+<table align="center">
+<tr><td>
+
 https://github.com/user-attachments/assets/9a265c59-527a-4591-be0f-2074d7bdd31b
+
+</td></tr>
+</table>
 
 ---
 
@@ -33,23 +39,28 @@ Digital art invites more than a passing glance. A small gesture can change a sce
 - Direct links to individual scenes through hash routes, such as `/#/waterlilies`.
 - In-app artwork credits and separate licensing records for external assets.
 
-| Experiment | Interaction |
-|---|---|
-| A little breeze | Move through an almond blossom scene. |
-| Good hair day | Brush the character's hair and change its outfit color. |
-| After dark | Mix and launch fireworks. |
-| A winter pause | Leave marks in the snow. |
-| Leave a trace | Draw on a foggy mirror. |
-| Same, but different | Interact with a Three.js lava scene. |
-| Make some room | Move through a crowd. |
-| A chance of colour | Pour colored paint over an umbrella. |
-| Venus, Water & Oil | Tilt a vessel containing a painted Venus. |
-| Bremen Shadow Play | Arrange figures in a shadow scene. |
-| Impossible Stairs | Explore a Penrose staircase animation. |
-| Goldfish Bowl | Feed swimming goldfish. |
-| Four Hourglasses | Flip hourglasses and watch the sand fall. |
-| Crumpled Paper | Hold to crumple and throw a sheet of paper. |
-| Water Lilies | Move lilies across a painted pond. |
+<table align="center">
+<thead>
+<tr><th>Experiment</th><th>Interaction</th></tr>
+</thead>
+<tbody>
+<tr><td>A little breeze</td><td>Move through an almond blossom scene.</td></tr>
+<tr><td>Good hair day</td><td>Brush the character&#x27;s hair and change its outfit color.</td></tr>
+<tr><td>After dark</td><td>Mix and launch fireworks.</td></tr>
+<tr><td>A winter pause</td><td>Leave marks in the snow.</td></tr>
+<tr><td>Leave a trace</td><td>Draw on a foggy mirror.</td></tr>
+<tr><td>Same, but different</td><td>Interact with a Three.js lava scene.</td></tr>
+<tr><td>Make some room</td><td>Move through a crowd.</td></tr>
+<tr><td>A chance of colour</td><td>Pour colored paint over an umbrella.</td></tr>
+<tr><td>Venus, Water &amp; Oil</td><td>Tilt a vessel containing a painted Venus.</td></tr>
+<tr><td>Bremen Shadow Play</td><td>Arrange figures in a shadow scene.</td></tr>
+<tr><td>Impossible Stairs</td><td>Explore a Penrose staircase animation.</td></tr>
+<tr><td>Goldfish Bowl</td><td>Feed swimming goldfish.</td></tr>
+<tr><td>Four Hourglasses</td><td>Flip hourglasses and watch the sand fall.</td></tr>
+<tr><td>Crumpled Paper</td><td>Hold to crumple and throw a sheet of paper.</td></tr>
+<tr><td>Water Lilies</td><td>Move lilies across a painted pond.</td></tr>
+</tbody>
+</table>
 
 ## Repository layout
 
