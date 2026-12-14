@@ -1,6 +1,16 @@
-# Play Form
+# Spark Gallery
 
-A collection of 15 interactive browser artworks built with React, TypeScript and Canvas/WebGL. Drag, brush, tilt, feed, paint and explore small movements.
+15 interactive art experiments to spark your imagination through play.
+
+Built with React, TypeScript and Canvas/WebGL. Drag, brush, tilt, feed and paint to discover what a small gesture can create.
+
+[Explore Spark Gallery](https://play-form-dusdn.roomyclover9.chatgpt.site)
+
+## GitHub repository
+
+- **Name:** `spark-gallery`
+- **Description:** 15 interactive art experiments to spark your imagination through play.
+- **Topics:** `interactive-art`, `creative-coding`, `digital-art`, `web-experiments`, `react`, `typescript`, `canvas`, `threejs`, `vite`, `hackathon`
 
 ## Run
 
@@ -20,7 +30,7 @@ Drag or scroll the gallery, or use the arrow keys. The grid button changes the v
 
 ## Source history and credits
 
-This repository starts from a new, sanitized snapshot dated 2026-12-14. It contains no previous development history, original FFF umbrella image, old restoration, deployment archives, Notion briefs, certificates, screenshots, local account metadata or hosting credentials. The new umbrella traveller is an independently constructed SVG.
+This repository starts from a new, sanitized snapshot dated 2026-12-14. It contains no previous development history, original FFF umbrella image, old restoration, deployment archives, Notion briefs, certificates, screenshots, local account metadata or hosting credentials. The standalone umbrella is an independently constructed SVG.
 
 Concept inspiration: [Form Follows Function](https://fff.cmiscm.com/) by Jongmin Kim. This is an independent learning project, not an official or endorsed version. Original expression and third-party rights remain with their owners.
 
